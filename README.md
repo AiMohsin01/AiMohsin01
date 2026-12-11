@@ -1,57 +1,56 @@
-<!-- Header banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Ariful%20Islam%20Mohsin&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Researcher%20%7C%20Developer%20%7C%20Designer&descAlignY=58&descSize=18" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Ariful%20Islam%20Mohsin&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20%2F%20ML%20Engineer%20%E2%80%A2%20Researcher%20%E2%80%A2%20Full-Stack%20Developer&descAlignY=56&descSize=18" />
 </p>
 
-<!-- Typing line -->
 <p align="center">
-  <a href="https://github.com/AiMohsin01">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Mohsin+%F0%9F%91%8B;CSE+student+%40+North+South+University;I+build+AI+for+health+and+the+planet;I+also+design+and+edit+videos+%F0%9F%8E%AC" alt="Typing SVG" />
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=36BCF7&center=true&vCenter=true&width=700&lines=I+turn+data+into+working+AI+products;Medical+imaging+%E2%80%A2+Computer+vision+%E2%80%A2+Remote+sensing;From+research+idea+to+trained+model+to+app;Open+to+remote+AI%2FML+roles+and+research+work" alt="Typing SVG" />
 </p>
 
-<!-- Badges -->
 <p align="center">
-  <a href="https://www.linkedin.com/in/ariful-mohsin"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:atif.hossain.001@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <img src="https://komarev.com/ghpvc/?username=AiMohsin01&style=for-the-badge&color=36BCF7&label=Profile+Views" />
+  <img src="https://img.shields.io/badge/Status-Open%20to%20Work-2ea44f?style=for-the-badge&logo=handshake&logoColor=white" />
+  <a href="https://www.linkedin.com/in/ariful-mohsin"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:atif.hossain.001@gmail.com"><img src="https://img.shields.io/badge/Email-Hire%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <img src="https://img.shields.io/badge/Location-Dhaka%20%7C%20Remote%20(UTC%2B6)-555?style=for-the-badge&logo=googlemaps&logoColor=white" />
 </p>
 
 ---
 
-## 👋 About Me
+## 👨‍💻 About Me
 
-- 🎓 I study **Computer Science and Engineering** at **North South University**, Dhaka.
-- 🔬 I work as a **Research Assistant** at NSU.
-- 🧠 I do research in **deep learning**, **medical imaging** and **remote sensing**.
-- 🚀 I am **VP of Marketing and Branding** at **NSU Young Entrepreneurs Society** (250+ members).
-- 🎨 I love **design**, **motion graphics** and **video editing**.
-- ⚡ Fun fact: I can train a model and edit its demo video on the same day.
+I am a **CSE student at North South University** and a **Research Assistant at NSU**.
+I build deep learning models for **medical imaging**, **computer vision** and **satellite data**.
+I also build the apps around them, and I design the visuals that sell them.
 
----
-
-## 🔬 What I Am Working On
-
-| Area | Topic |
-|------|-------|
-| 🩺 Medical AI | Skin lesion classification you can trust (CNN + ViT, Grad-CAM) |
-| 🫀 Medical AI | Echocardiogram dehazing with Mamba models |
-| 🧬 Medical AI | Calibrated IDH prediction from glioma MRI |
-| 🚶 Computer Vision | Person re-identification with world models |
-| 🛰️ Remote Sensing | Crop yield and flood damage from satellite images |
-| ⌚ TinyML | On-device ECG arrhythmia detection |
+- 🔬 Research Assistant at North South University
+- 📄 Medical AI research, with a chest X-ray paper now under major revision
+- 🚀 VP of Marketing and Branding, NSU Young Entrepreneurs Society (250+ members)
+- 🎨 Designer and video editor, so my demos look as good as they work
 
 ---
 
-## 🛠️ Tech Stack
+## 💼 What I Can Do For Your Team
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,c,cpp,js,ts,dart,flutter,php,mysql,git,github,vscode&perline=7" />
-</p>
+| | Skill | What you get |
+|---|-------|--------------|
+| 🧠 | **Deep Learning** | CNN, ViT and Mamba models, trained and tuned on real data |
+| 🩺 | **Medical AI** | Classification, segmentation and explainable AI (Grad-CAM) for MRI, X-ray, echo and skin images |
+| 🛰️ | **Remote Sensing** | Crop yield and flood damage models from satellite images |
+| ⌚ | **TinyML** | Small models that run on devices, like ECG arrhythmia detection |
+| 🌐 | **Full-Stack Apps** | Flutter, TypeScript, PHP and MySQL apps that put the model in users' hands |
+| 🎬 | **Design and Video** | UI design, motion graphics and product demo videos |
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=figma,ps,ai,pr,ae,blender&perline=6" />
-</p>
+---
+
+## 🔬 Current Research
+
+```text
+▸ Trust-aware skin lesion classification   CNN + ViT, Grad-CAM, HAM10000
+▸ Echocardiogram dehazing                  Mamba-based model, IEEE target
+▸ Calibrated IDH prediction                Glioma MRI, uncertainty
+▸ Person re-identification                 World models on MEVID
+▸ Crop yield and flood damage              Satellite imagery, Bangladesh
+▸ Chest X-ray explainable AI               XAI method comparison
+```
 
 ---
 
@@ -60,36 +59,55 @@
 | Project | What it does | Stack |
 |---------|--------------|-------|
 | [🧠 MindMate](https://github.com/AiMohsin01/mindmate) | Mental health chatbot for university students | Python, PHP, MySQL, Dialogflow |
-| [💊 MedEASE](https://github.com/AiMohsin01/MedEASE) | Health app built with Flutter | Dart, Flutter |
-| [📝 IELTS Coach](https://github.com/AiMohsin01/Ielts-coach) | Helps you practice for the IELTS | TypeScript |
-| [🎧 Personal Audio Book](https://github.com/AiMohsin01/personal-Audio-book) | Your own audiobook player | TypeScript |
-| [🎵 The Melody Enchantment](https://github.com/AiMohsin01/THE-MELODY-ENCHANTMENT) | Music album manager in C | C |
-| [❌ Tic Tac Toe](https://github.com/AiMohsin01/tic-tac-toe) | Classic game in the browser | JavaScript |
+| [💊 MedEASE](https://github.com/AiMohsin01/MedEASE) | Health app for patients | Dart, Flutter |
+| [📝 IELTS Coach](https://github.com/AiMohsin01/Ielts-coach) | Practice tool for IELTS learners | TypeScript |
+| [🎧 Personal Audio Book](https://github.com/AiMohsin01/personal-Audio-book) | Personal audiobook player | TypeScript |
+| [🎵 The Melody Enchantment](https://github.com/AiMohsin01/THE-MELODY-ENCHANTMENT) | Music album manager with file handling | C |
+| [❌ Tic Tac Toe](https://github.com/AiMohsin01/tic-tac-toe) | Browser game | JavaScript |
 
 ---
 
-## 📊 GitHub Stats
+## 🛠️ Tech Stack
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=AiMohsin01&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AiMohsin01&layout=compact&theme=tokyonight&hide_border=true" />
+**AI and Data**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,opencv&theme=dark" />
 </p>
+
+**Development**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=c,cpp,js,ts,dart,flutter,php,mysql,git,github,vscode,linux&theme=dark" />
+</p>
+
+**Design**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=figma,ps,ai,pr,ae,blender&theme=dark" />
+</p>
+
+---
+
+## 📈 GitHub Activity
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=AiMohsin01&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AiMohsin01&theme=tokyo-night&hide_border=true&area=true" width="95%" />
 </p>
 
 ---
 
 ## 🤝 Let's Work Together
 
-I am open to **research collaboration**, **AI/ML projects** and **design work**.
-Send me a message on LinkedIn or by email. I reply fast.
+I am open to **remote AI/ML roles**, **research collaborations** and **freelance projects**.
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" />
+  <a href="mailto:atif.hossain.001@gmail.com"><img src="https://img.shields.io/badge/📩%20Email%20Me-D14836?style=for-the-badge" /></a>
+  <a href="https://www.linkedin.com/in/ariful-mohsin"><img src="https://img.shields.io/badge/💼%20LinkedIn-0A66C2?style=for-the-badge" /></a>
+</p>
+
+<p align="center"><i>I usually reply within 24 hours.</i></p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" />
 </p>
