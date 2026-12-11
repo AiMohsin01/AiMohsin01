@@ -58,12 +58,12 @@ I also build the apps around them, and I design the visuals that sell them.
 
 | Project | What it does | Stack |
 |---------|--------------|-------|
-| [🧠 MindMate](https://github.com/AiMohsin01/mindmate) | Mental health chatbot for university students | Python, PHP, MySQL, Dialogflow |
-| [💊 MedEASE](https://github.com/AiMohsin01/MedEASE) | Health app for patients | Dart, Flutter |
-| [📝 IELTS Coach](https://github.com/AiMohsin01/Ielts-coach) | Practice tool for IELTS learners | TypeScript |
-| [🎧 Personal Audio Book](https://github.com/AiMohsin01/personal-Audio-book) | Personal audiobook player | TypeScript |
-| [🎵 The Melody Enchantment](https://github.com/AiMohsin01/THE-MELODY-ENCHANTMENT) | Music album manager with file handling | C |
-| [❌ Tic Tac Toe](https://github.com/AiMohsin01/tic-tac-toe) | Browser game | JavaScript |
+| [💊 MedEASE](https://github.com/AiMohsin01/MedEASE) | Cross-platform health app: doctor appointments, health records, blood donation and an AI health guide | Flutter, Dart, Firebase |
+| [📝 IELTS AI Coach](https://github.com/AiMohsin01/Ielts-coach) | Full-stack IELTS prep platform with practice for all 4 skills, AI feedback and 294 video lessons | TypeScript, Node, Docker |
+| [🎧 Folio Audiobooks](https://github.com/AiMohsin01/personal-Audio-book) | Offline-first audiobook PWA with local text-to-speech. No accounts, no cloud | React, TypeScript, Python |
+| [🧠 MindMate](https://github.com/AiMohsin01/mindmate) | Mental health support chatbot for university students | Python, PHP, MySQL, Dialogflow |
+| [🎮 AIM ARCADE](https://github.com/AiMohsin01/tic-tac-toe) | Tic Tac Toe with a smart CPU, local multiplayer and a scoreboard | JavaScript, HTML, CSS |
+| [🎵 The Melody Enchantment](https://github.com/AiMohsin01/THE-MELODY-ENCHANTMENT) | Music album manager with structures and file handling | C |
 
 ---
 
