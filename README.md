@@ -9,7 +9,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Status-Open%20to%20Work-2ea44f?style=for-the-badge&logo=handshake&logoColor=white" />
   <a href="https://www.linkedin.com/in/ariful-mohsin"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:atif.hossain.001@gmail.com"><img src="https://img.shields.io/badge/Email-Hire%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="mailto:ariful.mohsin@gmail.com"><img src="https://img.shields.io/badge/Email-Hire%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <img src="https://img.shields.io/badge/Location-Dhaka%20%7C%20Remote%20(UTC%2B6)-555?style=for-the-badge&logo=googlemaps&logoColor=white" />
 </p>
 
@@ -102,7 +102,7 @@ I also build the apps around them, and I design the visuals that sell them.
 I am open to **remote AI/ML roles**, **research collaborations** and **freelance projects**.
 
 <p align="center">
-  <a href="mailto:atif.hossain.001@gmail.com"><img src="https://img.shields.io/badge/📩%20Email%20Me-D14836?style=for-the-badge" /></a>
+  <a href="mailto:ariful.mohsin@gmail.com"><img src="https://img.shields.io/badge/📩%20Email%20Me-D14836?style=for-the-badge" /></a>
   <a href="https://www.linkedin.com/in/ariful-mohsin"><img src="https://img.shields.io/badge/💼%20LinkedIn-0A66C2?style=for-the-badge" /></a>
 </p>
 
